@@ -14,13 +14,13 @@ CivicGate is a prototype for querying federal spending data through the Model Co
 
 What happens when an agent loses its supervisor or an impostor claims authority? HELM’s frozen Phase 0 examined four synthetic scenarios. Replaying each scenario reproduced its decisions and final state. Phase 1 agent experiments are still at the proposal stage. [Phase 0 verification record](https://github.com/Nova-Labs-Research/HELM/blob/372ff19b82767ae7aded51d5bc716f34850f8032/docs/VERIFICATION.md)
 
-### [Nova Aegis](https://github.com/Nova-Labs-Research/Nova-Aegis)
+### [Agent K](https://github.com/drosadocastro-bit/Agent_K)
 
-Nova Aegis tests how a local workstation can preserve the evidence behind a decision. Its prototype uses synthetic records. The Phase 100 audit found that individual entries could check out even when the history was incomplete. It explains why a reviewer needs an independently retained checkpoint. [Phase 100 audit](https://github.com/Nova-Labs-Research/Nova-Aegis/blob/e3d675750d9b01f5a0dfd811b44464aaddb04c80/docs/audits/phase-100-audit.md)
+Agent K reviews recorded AI agent traces for integrity issues. Its default evaluator uses deterministic rules and makes no model or network calls. The project documents misses and false alarms so reviewers can see what a passing result does and does not establish. [Measured accuracy](https://github.com/drosadocastro-bit/Agent_K#measured-accuracy)
 
-### [PRAETOR-MCP](https://github.com/drosadocastro-bit/PRAETOR_MCP)
+### [Project ARIA 2.0](https://github.com/drosadocastro-bit/Aria-2.0)
 
-This earlier prototype uses fictional maintenance records to test the limits of AI-generated advice. Its evaluation includes missing sources, contradictory evidence, and cases where a recommendation needs human review. [Synthetic evaluation](https://github.com/drosadocastro-bit/PRAETOR_MCP/blob/54a69fc8472c44df668ec2a66e74abb038f667e9/docs/PRAETOR_MCP_EVALUATION.md)
+ARIA explores how an edge AI assistant can work without granting itself new permissions. Offline tests use synthetic data and mock services to check explicit permissions, session memory, and resource limits. Live inference and vehicle operation are not authorized. [Governance status](https://github.com/drosadocastro-bit/Aria-2.0#governance-status)
 
 ## Applied projects
 
